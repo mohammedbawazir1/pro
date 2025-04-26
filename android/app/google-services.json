@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "791179046301",
+    "project_id": "protofolio-a9379",
+    "storage_bucket": "protofolio-a9379.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:791179046301:android:040ee5b9f4645a8fdb9374",
+        "android_client_info": {
+          "package_name": "com.example.prtofolio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0x8lPeLn_8ZVYbTKOUyd-H4XvPTVWPx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
