@@ -11,6 +11,10 @@ class _NavbarDesktop extends StatelessWidget {
       padding: Space.all(),
       color: appProvider.isDark ? Colors.black : Colors.white,
       child: Row(
+        mainAxisAlignment: MainAxisAlignment.end, // هذا يحرك العناصر لليسار
+        textDirection: TextDirection
+            .rtl, // يغير الاتجاه من اليمين لليسار إلى اليسار لليمين
+
         children: [
           const NavBarLogo(),
           Space.xm!,
@@ -42,7 +46,7 @@ class _NavbarDesktop extends StatelessWidget {
                 padding: Space.all(1.25, 0.45),
                 child: Text(
                   'RESUME',
-                  style: AppText.l1b,
+                  style: AppText.l1!.copyWith(fontFamily: 'Tajawal'),
                 ),
               ),
             ),

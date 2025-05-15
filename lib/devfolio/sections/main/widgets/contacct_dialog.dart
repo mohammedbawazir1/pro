@@ -60,15 +60,18 @@ class _ContactDialogState extends State<ContactDialog> {
           mainAxisSize: MainAxisSize.min,
           children: [
             const Text(
-              "Get in Touch",
-              style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+              "للتواصل بنا",
+              style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  fontFamily: 'Tajawal'),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 20),
             TextFormField(
               controller: nameController,
               decoration: InputDecoration(
-                labelText: "Your Name",
+                labelText: "اسمك",
                 prefixIcon: const Icon(Icons.person),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
@@ -79,7 +82,7 @@ class _ContactDialogState extends State<ContactDialog> {
             TextFormField(
               controller: emailController,
               decoration: InputDecoration(
-                labelText: "Your Email",
+                labelText: "الايميل",
                 prefixIcon: const Icon(Icons.email),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
@@ -91,7 +94,7 @@ class _ContactDialogState extends State<ContactDialog> {
               controller: messageController,
               maxLines: 5,
               decoration: InputDecoration(
-                labelText: "Your Message",
+                labelText: "رسالة",
                 prefixIcon: const Icon(Icons.message),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
@@ -105,20 +108,22 @@ class _ContactDialogState extends State<ContactDialog> {
                 TextButton(
                   onPressed: () => Navigator.of(context).pop(),
                   style: TextButton.styleFrom(
-                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
+                    padding: const EdgeInsets.symmetric(
+                        horizontal: 20, vertical: 10),
                     foregroundColor: Colors.grey[700],
                     textStyle: const TextStyle(fontSize: 16),
                   ),
-                  child: const Text("Cancel"),
+                  child: const Text("خروج"),
                 ),
                 ElevatedButton(
                   onPressed: submitData,
                   style: ElevatedButton.styleFrom(
-                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-                    backgroundColor: Colors.blueAccent,
+                    padding: const EdgeInsets.symmetric(
+                        horizontal: 20, vertical: 10),
+                    backgroundColor: Colors.grey.shade300,
                     textStyle: const TextStyle(fontSize: 16),
                   ),
-                  child: const Text("Send"),
+                  child: const Text("ارسال"),
                 ),
               ],
             ),

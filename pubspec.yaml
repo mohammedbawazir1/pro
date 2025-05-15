@@ -119,13 +119,14 @@ flutter:
   # list giving the asset and other descriptors for the font. For
   # example:
   fonts:
-    - family: Agustina
+    - family: Tajawal
       fonts:
-        - asset: fonts/agustina/agustina.otf
+        - asset: fonts/Tajawal-Bold.ttf
+        - asset: fonts/Tajawal-Regular.ttf
     
-    - family: Montserrat
+    - family: reem
       fonts:
-        - asset: fonts/montserrat/montserrat.ttf
+        - asset: fonts/reem/ReemKufi-Bold.ttf
     
     - family: Poppins
       fonts:

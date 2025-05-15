@@ -43,9 +43,9 @@ class HomeMobile extends StatelessWidget {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Text(
-                      "HEY THERE! ",
+                      "مرحبا بك! ",
                       style: AppText.b2!.copyWith(
-                        fontFamily: 'Montserrat',
+                        fontFamily: 'Tajawal',
                       ),
                     ),
                     Space.x!,
@@ -57,15 +57,16 @@ class HomeMobile extends StatelessWidget {
                 ),
                 Space.y!,
                 Text(
-                  "Muhammad",
+                  "محمد ",
                   style: AppText.h3!.copyWith(
-                    fontFamily: 'Montserrat',
+                    fontFamily: 'Tajawal',
                     fontWeight: FontWeight.w100,
                   ),
                 ),
                 Text(
-                  "Hamza",
+                  "باوزير",
                   style: AppText.h3b!.copyWith(
+                    fontFamily: 'Tajawal',
                     height: 1,
                   ),
                 ),
@@ -79,19 +80,26 @@ class HomeMobile extends StatelessWidget {
                     AnimatedTextKit(
                       animatedTexts: [
                         TyperAnimatedText(
-                          ' Flutter Developer',
+                          "مطور تطبيقات فلاتر" ,
                           speed: const Duration(milliseconds: 50),
-                          textStyle: AppText.b1,
+                          textStyle: AppText.b1!.copyWith(
+    fontFamily: 'Tajawal', // ← أو أي خط أضفته مثل 'reem'
+  ),
+                      
                         ),
                         TyperAnimatedText(
-                          ' UI/UX Enthusiast',
+                          'مصمم واجهات',
                           speed: const Duration(milliseconds: 50),
-                          textStyle: AppText.b1,
+                          textStyle: AppText.b1!.copyWith(
+    fontFamily: 'Tajawal', // ← أو أي خط أضفته مثل 'reem'
+  ),
                         ),
                         TyperAnimatedText(
-                          ' A friend :)',
+                          'تعامل مع الداتابيس',
                           speed: const Duration(milliseconds: 50),
-                          textStyle: AppText.b1,
+                          textStyle: AppText.b1!.copyWith(
+    fontFamily: 'Tajawal', // ← أو أي خط أضفته مثل 'reem'
+  ),
                         ),
                       ],
                       repeatForever: true,

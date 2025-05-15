@@ -37,18 +37,18 @@ class StaticUtils {
   ];
 
   static const List<String> socialLinks = [
-    "https://facebook.com/mhmzdev",
-    "https://instagram.com/mhmzdev",
-    "https://twitter.com/mhmzdev",
-    "https://linkedin.com/in/mhmzdev",
-    "https://github.com/mhmzdev",
-    "https://mhmzdev.medium.com"
+    " ",
+    " ",
+    " ",
+    " ",
+    "https://github.com/m5-bawazir",
+    " "
   ];
 
   static const String resume =
-      'https://drive.google.com/file/d/1bDNNrkQtNVJbXcdwMSx0crQQvAF_nMwV/view?usp=sharing';
+      "https://drive.google.com/file/d/1lMQooDZxI-6WkCvzisvHzrpbaC9IA00M/view?usp=drive_link";
 
-  static const String gitHub = 'https://github.com/mhmzdev';
+  static const String gitHub = 'https://github.com/m5-bawazir';
 }
 
 class BodyUtils {

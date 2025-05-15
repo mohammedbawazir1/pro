@@ -39,7 +39,9 @@ class NavBarActionButton extends StatelessWidget {
             padding: Space.all(0.5, 0.45),
             child: Text(
               label,
-              style: AppText.l1,
+              style: AppText.l1!.copyWith(fontFamily: 'Tajawal', fontSize: 20),
+
+              ///هنا تغير نوع خط وحج النافبار
             ),
           ),
         ),

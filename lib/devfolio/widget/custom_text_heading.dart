@@ -14,7 +14,7 @@ class CustomSectionHeading extends StatelessWidget {
     return Text(
       text,
       style: AppText.h1!.copyWith(
-        fontFamily: 'Montserrat',
+        fontFamily: 'Tajawal',
       ),
     );
   }
@@ -30,7 +30,7 @@ class CustomSectionSubHeading extends StatelessWidget {
     return Text(
       text,
       style: AppText.l1!.copyWith(
-        fontFamily: 'Montserrat',
+        fontFamily: 'Tajawal',
       ),
     );
   }

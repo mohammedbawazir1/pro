@@ -110,6 +110,7 @@ class _ServiceCardState extends State<_ServiceCard> {
               Text(
                 widget.serviceTitle,
                 textAlign: TextAlign.center,
+                style: TextStyle(fontFamily: 'Tajawal'),
               ),
             ],
           ),

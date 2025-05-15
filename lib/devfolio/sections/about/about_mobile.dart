@@ -28,10 +28,10 @@ class AboutMobile extends StatelessWidget {
       child: Column(
         children: [
           const CustomSectionHeading(
-            text: '\nAbout Me',
+            text: '\nحول',
           ),
           const CustomSectionSubHeading(
-            text: 'Get to know me :)',
+            text: 'لتعرفني اكثر :)',
           ),
           Space.y1!,
           Image.asset(
@@ -42,32 +42,30 @@ class AboutMobile extends StatelessWidget {
             height: height * 0.03,
           ),
           Align(
-            alignment: Alignment.centerLeft,
+            alignment: Alignment.centerRight,
             child: Text(
-              "Who am I?",
+              "مين انا?",
               style: AppText.b2!.copyWith(
                 color: AppTheme.c!.primary,
               ),
             ),
           ),
           Space.y1!,
-          Text(
-            AboutUtils.aboutMeHeadline,
-            style: AppText.b2b!.copyWith(
-              fontFamily: 'Montserrat',
-            ),
-          ),
+          Text(AboutUtils.aboutMeHeadline,
+              style: AppText.b2b!.copyWith(
+                fontFamily: 'Tajawal',
+              ),
+              textAlign: TextAlign.end),
           SizedBox(
             height: height * 0.02,
           ),
-          Text(
-            AboutUtils.aboutMeDetail,
-            style: AppText.l1!.copyWith(
-              height: 2,
-              letterSpacing: 1.1,
-              fontFamily: 'Montserrat',
-            ),
-          ),
+          Text(AboutUtils.aboutMeDetail,
+              style: AppText.l1!.copyWith(
+                height: 2,
+                letterSpacing: 1.1,
+                fontFamily: 'Tajawal',
+              ),
+              textAlign: TextAlign.end),
           Space.y!,
           Divider(
             color: Colors.grey[800],
@@ -75,7 +73,7 @@ class AboutMobile extends StatelessWidget {
           ),
           Space.y!,
           Text(
-            'Technologies I have worked with:',
+            'تقنياتي لتعرفني اكثر:',
             style: AppText.l1!.copyWith(
               color: AppTheme.c!.primary,
             ),
@@ -98,16 +96,17 @@ class AboutMobile extends StatelessWidget {
             height: height * 0.02,
           ),
           const AboutMeData(
-            data: "Name",
-            information: "Muhammad Hamza",
+            data: " الاسم",
+            information: "محمد باوزير",
           ),
           const AboutMeData(
-            data: "Email",
-            information: "hamza.6.shakeel@gmail.com",
-          ),
+
+              data: "mohammed.bawa@hotmail.com", information: "الايميل"),
+          /*
+          
           Space.y!,
           OutlinedButton(
-              child: const Text("Resume"),
+              child: const Text("MyCv"),
               onPressed: () {
                 kIsWeb
                     ? html.window.open(StaticUtils.resume, "pdf")
@@ -128,6 +127,8 @@ class AboutMobile extends StatelessWidget {
                     ),
                   )
                   .toList()),
+
+                 */
         ],
       ),
     );

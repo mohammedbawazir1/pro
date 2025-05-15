@@ -26,12 +26,16 @@ class AboutMeData extends StatelessWidget {
             TextSpan(
               text: "$data: ",
               style: AppText.l1b!.copyWith(
+                fontSize: 15,
+                fontFamily: 'Tajawal',
                 color: appProvider.isDark ? Colors.white : Colors.black,
               ),
             ),
             TextSpan(
               text: " $information\n",
               style: AppText.l1!.copyWith(
+                fontSize: 15,
+                fontFamily: 'Tajawal',
                 color: appProvider.isDark ? Colors.white : Colors.black,
               ),
             ),

@@ -8,14 +8,14 @@ class ContactUtils {
   ];
 
   static const List<String> titles = [
-    "Location",
-    "Phone",
-    "Email",
+    "الموقع",
+    "هاتف",
+    "الايميل",
   ];
 
   static const List<String> details = [
     "Yemen, Hadrmout",
     "0 0005555555",
-    "mmmm@mmm.com",
+    "mohammed.bawa@hotmail.com",
   ];
 }

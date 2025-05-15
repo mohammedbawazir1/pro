@@ -31,13 +31,17 @@ class _ServiceCardBackWidget extends StatelessWidget {
                 context: context,
                 builder: (contecxt) => AlertDialog(
                       title: Text(
-                        "Hire Me!",
-                        style: AppText.b2b,
+                        "تواصل معي !",
+                        //  style: AppText.b2b,
+                        style: TextStyle(fontFamily: 'Tajawal'),
                       ),
                       actions: [
                         TextButton(
                           onPressed: () => Navigator.pop(context),
-                          child: const Text("Back"),
+                          child: const Text(
+                            "رجوع",
+                            style: TextStyle(fontFamily: 'Tajawal'),
+                          ),
                         )
                       ],
                       content: Column(
@@ -47,8 +51,10 @@ class _ServiceCardBackWidget extends StatelessWidget {
                           MaterialButton(
                             height: 40.0,
                             onPressed: () => openURL(
-                              'https://api.whatsapp.com/send?phone=923460159889',
-                            ),
+                                // هنا تضع مسار الواتساب
+                                " "
+                                // 'https://api.whatsapp.com/send?phone=923460159889',
+                                ),
                             color: const Color(0xff34CB62),
                             child: Row(
                               mainAxisSize: MainAxisSize.min,
@@ -71,7 +77,8 @@ class _ServiceCardBackWidget extends StatelessWidget {
                           MaterialButton(
                             height: 40.0,
                             onPressed: () => openURL(
-                              'https://www.upwork.com/freelancers/~0197b0f6aaeba9675f',
+                              //هنا تضع مسار الاب ورك
+                              " ",
                             ),
                             color: const Color(0xff13A800),
                             child: Row(
@@ -96,10 +103,9 @@ class _ServiceCardBackWidget extends StatelessWidget {
                       ),
                     )),
             child: Text(
-              'HIRE ME!',
-              style: AppText.b2!.copyWith(
-                color: Colors.white,
-              ),
+              'تواصل معي!',
+              style: AppText.b2!
+                  .copyWith(color: Colors.white, fontFamily: 'Tajawal'),
             ),
           ),
         )

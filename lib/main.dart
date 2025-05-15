@@ -68,19 +68,20 @@ class _MaterialChildState extends State<MaterialChild> {
     initAppTheme();
     super.initState();
   }
-
+ /////// protofilo aaraabic
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      
       debugShowCheckedModeBanner: false,
       title: 'Mohammed Bawazir',
-      theme: theme.themeLight,
+      theme: theme.themeLight,   
       darkTheme: theme.themeDark,
       themeMode: widget.provider.themeMode,
       initialRoute: "/",
-      routes: {
+      routes: {  
         "/": (context) => const MainPage(),
       },
-    );
+    );   
   }
 }

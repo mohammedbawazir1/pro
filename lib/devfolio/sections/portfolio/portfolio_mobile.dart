@@ -6,12 +6,14 @@ import 'package:prtofolio/devfolio/configs/app_typography.dart';
 import 'package:prtofolio/devfolio/configs/space.dart';
 import 'package:prtofolio/devfolio/widget/custom_text_heading.dart';
 import 'package:prtofolio/devfolio/widget/project_card.dart';
+import 'package:prtofolio/devfolio/widget/project_card_mobile.dart';
 
+/////////////////////////////////////
 class ProjectsSectionMobile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     double height = MediaQuery.of(context).size.height;
-    
+
     return StreamBuilder<QuerySnapshot>(
       stream: FirebaseFirestore.instance
           .collection('projects')
@@ -29,9 +31,9 @@ class ProjectsSectionMobile extends StatelessWidget {
 
         return Column(
           children: [
-            const CustomSectionHeading(text: "\nPortfolio"),
+            const CustomSectionHeading(text: "\nمعرض اعمالي"),
             const CustomSectionSubHeading(
-              text: "Here are few samples of my previous work :)\n\n",
+              text: "هنا بعض المشاريع واعمالي البسيطة :)\n\n",
             ),
             CarouselSlider.builder(
               itemCount: projects.length,
@@ -39,19 +41,23 @@ class ProjectsSectionMobile extends StatelessWidget {
                 final data = projects[i].data() as Map<String, dynamic>;
                 return Padding(
                   padding: const EdgeInsets.symmetric(vertical: 15.0),
-                  child: ProjectCard(
-                    banner: data['mainImage'],
-                    projectTitle: data['title'],
-                    projectDescription: data['subtitle'],
-                 //   projectLink: data['apkUrl'],
+                  child: SizedBox(
+                    height: height * 0.50,
+                    child: ProjectCardMobile(
+                      banner: data['mainImage'],
+                      projectTitle: data['title'],
+                      projectDescription: data['subtitle'],
+                      projectLink: data['apkUrl'],
+                      subImages: List<String>.from(data['subImages'] ?? []),
+                    ),
                   ),
                 );
               },
               options: CarouselOptions(
-                height: height * 0.4,
+                height: height * 0.45,
                 autoPlay: true,
                 autoPlayInterval: const Duration(seconds: 5),
-                enlargeCenterPage: true,
+                // argeCenterPage: true,
                 autoPlayCurve: Curves.fastOutSlowIn,
                 autoPlayAnimationDuration: const Duration(milliseconds: 800),
                 enableInfiniteScroll: false,
@@ -66,8 +72,9 @@ class ProjectsSectionMobile extends StatelessWidget {
                   // يمكنك تحديد رابط هنا حسب المطلوب
                 },
                 child: Text(
-                  'See More',
-                  style: AppText.l1b,
+                  'روؤية المزيد',
+                  //  style: AppText.l1b,
+                  style: TextStyle(fontFamily: 'Tajawal'),
                 ),
               ),
             ),

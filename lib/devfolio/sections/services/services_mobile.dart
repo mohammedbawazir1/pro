@@ -10,10 +10,10 @@ class ServiceMobile extends StatelessWidget {
     return Column(
       children: [
         const CustomSectionHeading(
-          text: '\nWhat I can do?',
+          text: '\nماذا استطيع ان افعل?',
         ),
         const CustomSectionSubHeading(
-          text: 'I may not be perfect but surely I\'m of some use :)\n\n',
+          text: 'انا لست مثالي ولكن بالتاكيد\'يجب انا احاول :)\n\n',
         ),
         Space.y!,
         CarouselSlider.builder(

@@ -1,4 +1,3 @@
-
 import 'package:provider/provider.dart';
 import 'package:prtofolio/devfolio/animations/entrance_fader.dart';
 import 'package:prtofolio/devfolio/configs/app.dart';
@@ -65,8 +64,8 @@ class _MainPageState extends State<MainPage> {
       floatingActionButton: FloatingActionButton(
         onPressed: _showContactDialog,
         backgroundColor: AppTheme.c!.primary,
-        child: const Icon(Icons.contact_mail),
-        tooltip: "Get in touch",
+        child: const Icon(Icons.message),
+        tooltip: "للتواصل بنا",
       ),
     );
   }

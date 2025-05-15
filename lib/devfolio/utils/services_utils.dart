@@ -10,18 +10,18 @@ class ServicesUtils {
   ];
 
   static const List<String> servicesTitles = [
-    "Mobile App Development",
-    "UI/UX Designing",
-    "Rapid Prototyping",
-    "Technical Blog Writing",
-    "Open Source - GitHub",
+    "انشاء وتطوير التطبيقات",
+    "تصميم واجهات المستخدم (UI/UX)",
+    "ربط التطبيقات بقاعدة البيانات",
+    "اصلاح الاخطاء وتحسين الاداء",
+    "Git ادارة الكود باستخدام",
   ];
 
   static const List<String> servicesDescription = [
-    "Android app development via Flutter\n- Splash Screen\n- Firebase Auth/Cloud\n- REST APIs\n- Maps integration and more...!",
-    "Modern UI/UX Designing\n- Adobe XD\n- Mobile & Web designs\n- Interactive UI designs\n- Responsiveness\n- Promo Videos and more..!",
-    "Rapid Prototype via Flutter\n- Working MVP\n- Quick & Working prototype",
-    "Technical Blog writing\n- Medium blogs\n- Soothing header images\n- SEO friendly\n- Researched topics and more..!",
-    "Open source GitHub Projects\n- Awesome README.md\n- Well documented\n- Header images and more...!",
+    "إنشاء تطبيقات عالية الأداء\n-  تعمل على أنظمة أندرويد وiOS والويب\n- مع تصميم عصري وتجربة مستخدم سلسة ",
+    "تصميم واجهات مستخدم عصرية\n- تصميم باستخدام Adobe XD أو Figma\n- تجربة استخدام مريحة وسهلة\n- دعم كامل لتصميم الويب والموبايل",
+    "ربط التطبيقات بأنظمة قواعد البيانات\n- دعم Firebase وMySQL وواجهات API\n- تخزين واسترجاع البيانات بكفاءة\n- تنسيق JSON لتبادل البيانات",
+    "تحليل واكتشاف الأخطاء البرمجية\n- تحسين سرعة واستقرار التطبيق\n- تتبع المشاكل وإصلاحها بسرعة\n- تقليل استهلاك الموارد والأخطاء غير المتوقعة",
+    "إدارة الكود باستخدام Git\n- تتبع التغييرات والنسخ الاحتياطية\n- العمل الجماعي على المشروع\n- استخدام GitHub لتنظيم الكود وتوثيقه"
   ];
 }

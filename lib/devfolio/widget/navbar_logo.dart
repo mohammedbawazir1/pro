@@ -14,9 +14,9 @@ class NavBarLogo extends StatelessWidget {
           style: AppText.b1,
         ),
         Text(
-          "Hamza",
+          "محمد",
           style: AppText.b1b!.copyWith(
-            fontFamily: 'Agustina',
+            fontFamily: 'Tajawal',
           ),
         ),
         Text(

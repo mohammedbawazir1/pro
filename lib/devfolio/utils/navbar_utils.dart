@@ -2,13 +2,13 @@ import 'package:flutter/material.dart';
 
 class NavBarUtils {
   static const List<String> names = [
-    'HOME',
-    'ABOUT',
-    'SERVICES',
-    'PROJECTS',
-    'CONTACT',
+    'الرئيسية',
+    'حول',
+    'خدمات',
+    'مشاريع',
+    'تواصل',
   ];
-
+     
   static const List<IconData> icons = [
     Icons.home,
     Icons.person,

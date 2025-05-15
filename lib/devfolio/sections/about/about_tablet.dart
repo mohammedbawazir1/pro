@@ -28,12 +28,12 @@ class AboutTab extends StatelessWidget {
         children: [
           const Center(
             child: CustomSectionHeading(
-              text: '\nAbout Me',
+              text: '\nحول',
             ),
           ),
           const Center(
             child: CustomSectionSubHeading(
-              text: 'Get to know me :)',
+              text: 'لتعرفني اكثر :)',
             ),
           ),
           Space.y1!,
@@ -45,7 +45,7 @@ class AboutTab extends StatelessWidget {
             height: height * 0.03,
           ),
           Text(
-            "Who am I?",
+            "مين انا?",
             style: AppText.b2!.copyWith(
               color: AppTheme.c!.primary,
             ),
@@ -54,7 +54,7 @@ class AboutTab extends StatelessWidget {
           Text(
             AboutUtils.aboutMeHeadline,
             style: AppText.b2b!.copyWith(
-              fontFamily: 'Montserrat',
+              fontFamily: 'Tajawal',
             ),
           ),
           SizedBox(
@@ -65,7 +65,7 @@ class AboutTab extends StatelessWidget {
             style: AppText.l1!.copyWith(
               height: 2,
               letterSpacing: 1.1,
-              fontFamily: 'Montserrat',
+              fontFamily: 'Tajawal',
             ),
           ),
           Space.y!,
@@ -75,7 +75,7 @@ class AboutTab extends StatelessWidget {
           ),
           Space.y!,
           Text(
-            'Technologies I have worked with:',
+            'تقنياتي لتعرفني اكثر:',
             style: AppText.l1!.copyWith(
               color: AppTheme.c!.primary,
             ),
@@ -99,11 +99,11 @@ class AboutTab extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   AboutMeData(
-                    data: "Name",
-                    information: "Muhammad Hamza",
+                    data: "الاسم",
+                    information: "محمد باوزير",
                   ),
                   AboutMeData(
-                    data: "Age",
+                    data: "العمر",
                     information: "24",
                   ),
                 ],
@@ -115,17 +115,19 @@ class AboutTab extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   AboutMeData(
-                    data: "Email",
-                    information: "hamza.6.shakeel@gmail.com",
+                    data: "ايميل",
+                    information: "mohammed.bawa@hotmail.com",
                   ),
                   AboutMeData(
-                    data: "From",
-                    information: "Attock, PK",
+                    data: "من",
+                    information: "السعودية",
                   ),
                 ],
               ),
             ],
           ),
+
+           /*
           Space.y1!,
           Row(
             children: [
@@ -135,7 +137,7 @@ class AboutTab extends StatelessWidget {
                 child: OutlinedButton(
                   onPressed: () => html.window.open(StaticUtils.resume, 'pdf'),
                   child: const Text(
-                    "Resume",
+                    "MyCv",
                   ),
                 ),
               ),
@@ -168,6 +170,8 @@ class AboutTab extends StatelessWidget {
               ),
             ],
           )
+          */
+          
         ],
       ),
     );

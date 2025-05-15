@@ -49,15 +49,13 @@ class _MobileDrawer extends StatelessWidget {
                           Navigator.pop(context);
                         },
                         child: ListTile(
-                          leading: Icon(
-                            NavBarUtils.icons[e.key],
-                            color: AppTheme.c!.primary,
-                          ),
-                          title: Text(
-                            e.value,
-                            style: AppText.l1,
-                          ),
-                        ),
+                            leading: Icon(
+                              NavBarUtils.icons[e.key],
+                              color: AppTheme.c!.primary,
+                            ),
+                            title: Text(e.value,
+                                style: AppText.l1!.copyWith(
+                                    fontFamily: 'Tajawal', fontSize: 16))),
                       ),
                     ),
                   ),

@@ -51,9 +51,9 @@ class HomeTab extends StatelessWidget {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Text(
-                      'WELCOME TO MY PORTFOLIO! ',
+                      'مرحبا بك في صفحتي الشخصية! ',
                       style: AppText.b2!.copyWith(
-                        fontFamily: 'Montserrat',
+                        fontFamily: 'Tajawal',
                       ),
                     ),
                     EntranceFader(
@@ -69,17 +69,16 @@ class HomeTab extends StatelessWidget {
                 ),
                 Space.y1!,
                 Text(
-                  "Mkookook",
+                  "محمد",
                   style: AppText.h1!.copyWith(
-                    fontFamily: 'Montserrat',
+                    fontFamily: 'Tajawal',
                     fontWeight: FontWeight.w100,
                   ),
                 ),
                 Text(
-                  "Hamza",
-                  style: AppText.h1b!.copyWith(
-                    height: 1,
-                  ),
+                  "باوزير",
+                  style:
+                      AppText.h1b!.copyWith(height: 1, fontFamily: 'Tajawal'),
                 ),
                 EntranceFader(
                   offset: const Offset(-10, 0),
@@ -94,19 +93,28 @@ class HomeTab extends StatelessWidget {
                       AnimatedTextKit(
                         animatedTexts: [
                           TyperAnimatedText(
-                            ' Flutter Developer',
+                            ' مطور تطبيقات فلاتر',
                             speed: const Duration(milliseconds: 50),
-                            textStyle: AppText.b1,
+                            textStyle: AppText.b1!.copyWith(
+                              fontFamily:
+                                  'Tajawal', // ← أو أي خط أضفته مثل 'reem'
+                            ),
                           ),
                           TyperAnimatedText(
-                            ' UI/UX Enthusiast',
+                            ' مصمم واجهات',
                             speed: const Duration(milliseconds: 50),
-                            textStyle: AppText.b1,
+                            textStyle: AppText.b1!.copyWith(
+                              fontFamily:
+                                  'Tajawal', // ← أو أي خط أضفته مثل 'reem'
+                            ),
                           ),
                           TyperAnimatedText(
-                            ' A friend :)',
+                            ' تعامل مع الداتابيس',
                             speed: const Duration(milliseconds: 50),
-                            textStyle: AppText.b1,
+                            textStyle: AppText.b1!.copyWith(
+                              fontFamily:
+                                  'Tajawal', // ← أو أي خط أضفته مثل 'reem'
+                            ),
                           ),
                         ],
                         isRepeatingAnimation: true,

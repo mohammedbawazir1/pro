@@ -26,15 +26,17 @@ class AboutDesktop extends StatelessWidget {
       padding: Space.h,
       child: Column(
         children: [
-          const CustomSectionHeading(
-            text: '\nAbout Me',
+          Text(
+            'حول',
+            style: AppText.h1!.copyWith(fontFamily: 'Tajawal', fontSize: 30),
           ),
           const CustomSectionSubHeading(
-            text: 'Get to know me :)',
+            text: 'لتعرفني اكثر :)',
           ),
           Space.y1!,
           Row(
             children: [
+              ////لازم تغيير صفحه حووول  هنا
               Expanded(
                 child: Image.asset(
                   StaticUtils.coloredPhoto,
@@ -46,19 +48,20 @@ class AboutDesktop extends StatelessWidget {
                 child: Container(
                   padding: EdgeInsets.only(left: width < 1230 ? 25.0 : 0),
                   child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Who am I?',
+                        textAlign: TextAlign.center,
+                        'مين اناا ؟',
                         style: AppText.b1!.copyWith(
                           color: AppTheme.c!.primary,
                         ),
                       ),
                       Space.y1!,
                       Text(
+                        textAlign: TextAlign.end,
                         AboutUtils.aboutMeHeadline,
                         style: AppText.b1b!.copyWith(
-                          fontFamily: 'Montserrat',
+                          fontFamily: 'Tajawal',
                         ),
                       ),
                       Space.y!,
@@ -67,7 +70,7 @@ class AboutDesktop extends StatelessWidget {
                         style: AppText.b2!.copyWith(
                           height: 2,
                           letterSpacing: 1.1,
-                          fontFamily: 'Montserrat',
+                          fontFamily: 'Tajawal',
                           fontSize: AppDimensions.normalize(5),
                         ),
                         textAlign: TextAlign.justify,
@@ -79,8 +82,9 @@ class AboutDesktop extends StatelessWidget {
                       ),
                       Space.y!,
                       Text(
-                        'Technologies I have worked with:',
+                        ': تقنيات اشتغلت مع ',
                         style: AppText.l1!.copyWith(
+                          fontFamily: 'Tajawal',
                           color: AppTheme.c!.primary,
                         ),
                       ),
@@ -97,19 +101,22 @@ class AboutDesktop extends StatelessWidget {
                         color: Colors.grey[800],
                         thickness: AppDimensions.normalize(0.5),
                       ),
+                      SizedBox(
+                        height: 10,
+                      ),
                       const Row(
                         children: [
                           Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
+                            crossAxisAlignment: CrossAxisAlignment.end,
                             children: [
                               AboutMeData(
-                                data: "Name",
-                                information: "Mohammed Bawazir",
+                                data: "ايميل",
+                                information: "mohammed.bawa@hotmail.com",
                               ),
-                              AboutMeData(
-                                data: "Age",
-                                information: "24",
-                              ),
+                              //  AboutMeData(
+                              //   data: "العمر",
+                              //  information: "24",
+                              //   ),
                             ],
                           ),
                           Spacer(),
@@ -117,17 +124,19 @@ class AboutDesktop extends StatelessWidget {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               AboutMeData(
-                                data: "Email",
-                                information: "hamza.6.shakeel@gmail.com",
+                                data: "الاسم",
+                                information: "محمد باوزير",
                               ),
-                              AboutMeData(
-                                data: "From",
-                                information: "Attock, PK",
-                              ),
+                              //  AboutMeData(
+                              //  data: "من",
+                              //   information: "السعودية",
+                              //  ),
                             ],
                           ),
                         ],
                       ),
+                      //
+                      /*
                       Space.y1!,
                       Row(
                         children: [
@@ -138,7 +147,7 @@ class AboutDesktop extends StatelessWidget {
                               onPressed: () =>
                                   html.window.open(StaticUtils.resume, 'pdf'),
                               child: const Text(
-                                "Resume",
+                                "MyCV",
                               ),
                             ),
                           ),
@@ -160,6 +169,7 @@ class AboutDesktop extends StatelessWidget {
                               )
                         ],
                       ),
+                      */
                     ],
                   ),
                 ),
